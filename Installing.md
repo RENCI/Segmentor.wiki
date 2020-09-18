@@ -16,7 +16,7 @@ Because Segmentor is not macOS verified, you may need to take the following step
 
 ![image](https://user-images.githubusercontent.com/289957/93638890-23f01980-f9c6-11ea-8c1e-f2315208d468.png)
 
-4. Keeping the now unlocked settings page open, close the original warning message and try opening Segmentor again. By doing so, a message will pop up on the settings page asking you to "Open Anyway". Click this then lock the settings by pressing the lock again.
+4. Keeping the now unlocked settings page open, close the original warning message and try opening Segmentor again. By doing so, a message will pop up on the settings page asking you to "Open Anyway" (circled in red). Click this then lock the settings by pressing the lock again.
 
 ![image](https://user-images.githubusercontent.com/289957/93638993-4a15b980-f9c6-11ea-9fb5-cbe282cf19a4.png)
 
