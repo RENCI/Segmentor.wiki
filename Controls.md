@@ -1,4 +1,4 @@
-## Controls:
+## Modes:
 
 Switch between **Navigation** and **Edit** modes by pressing the space bar, or with the `Mode` (N or E) GUI control.
 
