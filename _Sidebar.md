@@ -1,7 +1,7 @@
-[Home](Home)
+### [Home](Home)
 
-[Installing](Installing)
+### [Installing](Installing)
 
-[Data Loading and Saving](Data-Loading-and-Saving)
+### [Data Loading and Saving](Data-Loading-and-Saving)
 
-[Controls](Controls)
+### [Controls](Controls)
