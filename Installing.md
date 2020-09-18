@@ -2,7 +2,7 @@ Installers for Windows and macOS can be found under the **Assets** for each rele
 
 Windows installers are .exe files, and macOS installers are .dmg disk image files.
 
-# macOS Instructions
+### macOS Instructions
 
 Because Segmentor is not macOS verified, you may need to take the following steps to install it:
 
