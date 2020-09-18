@@ -12,7 +12,7 @@ Because Segmentor is not macOS verified, you may need to take the following step
 
 ![image](https://user-images.githubusercontent.com/289957/93638819-fc994c80-f9c5-11ea-8165-483e3f23d0f7.png)
 
-3. You will then be taken to the settings page. Press the lock and enter your password (or use your fingerprint) when prompted to unlock the settings.
+3. You will then be taken to the settings page. Press the lock (circled in red) and enter your password (or use your fingerprint) when prompted to unlock the settings.
 
 ![image](https://user-images.githubusercontent.com/289957/93638890-23f01980-f9c6-11ea-8c1e-f2315208d468.png)
 
