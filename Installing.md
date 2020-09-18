@@ -1,4 +1,6 @@
-Installers for Windows and macOS can be found under the **Assets** for each release on the [release page](https://github.com/RENCI/Segmentor/releases). Windows installers are .exe files, and macOS installers are .dmg disk image files.
+Installers for Windows and macOS can be found under the **Assets** for each release on the [release page](https://github.com/RENCI/Segmentor/releases). 
+
+Windows installers are .exe files, and macOS installers are .dmg disk image files.
 
 # macOS Instructions
 
