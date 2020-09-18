@@ -23,3 +23,5 @@ Because Segmentor is not macOS verified, you may need to take the following step
 5. Close the verification warning one last time and attempt to open Segmentor. Now you should be able to successfully open the application. 
 
 ![image](https://user-images.githubusercontent.com/289957/93639064-6d406900-f9c6-11ea-93cb-87c94070f78b.png)
+
+6. Happy segmenting!
