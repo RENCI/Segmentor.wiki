@@ -24,6 +24,7 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 * Move clipping plane: `Ctrl + right-click and drag` or `up arrow` and `down arrow`
 * Zoom to point: `f`
 ****
+* Add new region: `a`
 * Relabel current region (applies new labels if a region has been manually split): `u`
 * Merge with current region (applied to region under the cursor): `m`
 * Split current region: `2-9` (for number of split regions)
