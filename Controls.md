@@ -28,7 +28,6 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 * Relabel current region (applies new labels if a region has been manually split): `u`
 * Merge with current region (applied to region under the cursor): `m`
 * Split current region: `2-9` (for number of split regions)
-****
 * Region grow or shrink (based on voxel intensity of current cursor position): `g` (2D slice view only)
 ****
 * Toggle region visiblity filtering: `b`
