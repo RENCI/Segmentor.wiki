@@ -32,12 +32,13 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 * Region grow or shrink (based on voxel intensity of current cursor position): `g` (2D slice view only)
 ****
 * Toggle region visiblity filtering: `b`
-****
 * Reset visibility: `c`
 * Set visibility to current plane: `p`
-* Set visiblity to current region neighbors: `k`
+* Set visibility to current region neighbors: `k`
 ****
 * Adjust brush radius: `Ctrl + right arrow` or `Ctrl + left arrow`
+****
+* Mark region under cursor as 'done': `d`
 
 #### 2D Visualization:
 
@@ -57,6 +58,9 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 * Toggle slice plane visualization: `o`
 ****
 * Adjust region opacity: `Shift + right arrow` or `Shift + left arrow`
+****
+* Toggle 2D/3D view: `t`
+* Show 2D and 3D view: `r`
 
 ## Region Table:
 
