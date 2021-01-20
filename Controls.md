@@ -66,7 +66,8 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 ## Region Table:
 
 * Mouse-over cells in the *Id*, *Color*, or *Size* columns to highlight that region in the 3D view
-* Click cells in the *Id*, *Color*, or *Size* columns to select and fly to that region
-* Regions edited by the user are indicated in the *Modified* column
+* Click cells in the *Id* column to select and fly to that region
+* Click cells in the *Color* column to select the color for that region
+* Regions edited by the user are indicated in the *Refining* column
 * Click the check box in the *Done* column to indicate regions for which editing is complete, which will render them as grey in the 3D and 2D slice views
 * Click the button in the *Remove* column to remove that region
