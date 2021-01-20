@@ -23,6 +23,8 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 * Select current label: `Middle-click or Ctrl + left-click` on segmentation region
 * Move clipping plane: `Ctrl + right-click and drag` or `up arrow` and `down arrow`
 * Zoom to point: `f`
+* Undo: `Ctrl + z`
+* Redo: `Ctrl + y`
 ****
 * Add new region: `a`
 * Relabel current region (applies new labels if a region has been manually split): `u`
