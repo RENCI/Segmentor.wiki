@@ -25,6 +25,7 @@ Switch between **Navigation** and **Edit** modes by pressing the space bar, or w
 * Zoom to point: `f`
 * Undo: `Ctrl + z`
 * Redo: `Ctrl + y`
+* Show x/y/z slice: `x`/`y`/`z`
 ****
 * Add new region: `a`
 * Relabel current region (applies new labels if a region has been manually split): `u`
