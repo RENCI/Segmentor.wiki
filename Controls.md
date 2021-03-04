@@ -1,3 +1,6 @@
+## Windows vs. Mac
+Controls below assume a Windows keyboard with Alt and Ctrl keys. On a Mac, Option should be substituted for Alt, and Command for Ctrl.
+
 ## Modes:
 
 Switch between **Navigation** and **Edit** modes by pressing the space bar, or with the `Mode` (N or E) GUI control.
