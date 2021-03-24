@@ -128,6 +128,8 @@ Adjust zoom such that the full volume/slice is visible.
 * Zoom to point: `f`
 * Undo: `Ctrl + z`
 * Redo: `Ctrl + y`
+* Toggle 2D/3D view: `t`
+* Show 2D and 3D view: `r`
 
 ### Both modes:
 
@@ -139,43 +141,6 @@ Adjust zoom such that the full volume/slice is visible.
 * Undo: `Ctrl + z`
 * Redo: `Ctrl + y`
 * Show x/y/z slice: `x`/`y`/`z`
-****
-* Add new region: `a`
-* Update current region (applies new labels if a region has been manually split): `u`
-* Merge with current region (applied to region under the cursor): `m`
-* Split current region: `2-9` (for number of split regions)
-* Region grow or shrink (based on voxel intensity of current cursor position): `g` (2D slice view only)
-****
-* Toggle region visiblity filtering: `b`
-* Reset visibility: `c`
-* Set visibility to current plane: `p`
-* Set visibility to current region neighbors: `k`
-****
-* Adjust brush radius: `Ctrl + right arrow` or `Ctrl + left arrow`
-****
-* Mark region under cursor as 'done': `d`
-
-#### 2D Visualization:
-
-* Window/level: `Shift + left-click and drag` (2D slice view only)
-* Set window/level to full intensity range of current slice: `=`
-* Set window/level to partial intensity range of current slice (higher contrast): `-`
-****
-* Toggle voxel overlay: `q`
-* Toggle region outline: `e`
-****
-* Adjust overlay opacity: `right arrow` or `left arrow`
-
-#### 3D Visualization
-
-* Toggle surface smoothing: `s`
-* Toggle surface normals: `n`
-* Toggle slice plane visualization: `o`
-****
-* Adjust region opacity: `Shift + right arrow` or `Shift + left arrow`
-****
-* Toggle 2D/3D view: `t`
-* Show 2D and 3D view: `r`
 
 ## Region Table:
 
