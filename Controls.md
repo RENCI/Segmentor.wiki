@@ -25,6 +25,7 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Paint (with current label): `left-click` or `left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click` or `left-click and drag`
 * Erase (voxels with current label) : `right-click` or `right-click and drag`
+
 Brush size can be adjusted by pressing `Ctrl + left arrow key` or `Ctrl + right arrow key`, or via the **Settings** menu.
 
 #### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
