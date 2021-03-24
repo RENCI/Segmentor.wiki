@@ -17,7 +17,7 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Rotate around view up vector: `Alt + left-click and drag`
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
-### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="25"> Edit ###`(space bar)`
+### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="25"> Edit `(space bar)`
 * Paint (with current label): `Left-click or left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click or left-click and drag`
 * Erase (voxels with current label) : `Right-click or right-click and drag`
