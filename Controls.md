@@ -41,6 +41,10 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 
 ## Actions
 
+Actions are editing operations applied to the current region.
+
+### <img src="https://user-images.githubusercontent.com/289957/112349781-678e4d80-8c9f-11eb-8664-b021000b9a95.png" width="25"> Fill `(l)`
+Fill any holes in the region, applied to current z-slice only.
 
 
 
