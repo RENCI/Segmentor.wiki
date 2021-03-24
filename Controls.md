@@ -25,7 +25,8 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 ### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
 * Add region: `Left-click in empty voxel` (2D slice view only)
 
-
+### <img src="https://user-images.githubusercontent.com/289957/112349607-40d01700-8c9f-11eb-813a-e9a5299510ef.png" width="25"> Merge `(m)`
+* Merge with current region: `Left-click any region`
 
 
 
