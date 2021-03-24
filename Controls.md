@@ -10,7 +10,7 @@ The Segmentor interface contains three primary views: the _3D view_, _2D slice v
 
 ![navigation icon](https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png) Switch between **Navigation** and **Edit** modes by pressing the space bar, or with the `Mode` (N or E) GUI control.
 
-<img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="200">
+<img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="20">
 
 ### Navigation mode:
 
