@@ -46,7 +46,17 @@ Actions are editing operations applied to the current region.
 ### <img src="https://user-images.githubusercontent.com/289957/112349781-678e4d80-8c9f-11eb-8664-b021000b9a95.png" width="25"> Fill `(l)`
 Fill any holes in the region, applied to current z-slice only.
 
+### <img src="https://user-images.githubusercontent.com/289957/112349810-6d842e80-8c9f-11eb-8cd8-31ae0aa3f052.png" width="25"> Update `(u)`
+Update region by creating new regions for any unconnected components.
 
+### <img src="https://user-images.githubusercontent.com/289957/112349839-72e17900-8c9f-11eb-9b65-dd19bc1ddb9b.png" width="25"> Clean `(0)`
+Clean region by removing any unconnected components and filling any holes in 3D.
+
+### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="25"> Split `(/)`
+Automatically split region into two parts. 
+
+### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="25"> Done `(d)`
+Toggle 'done' status for region.
 
 
 
