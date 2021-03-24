@@ -63,9 +63,17 @@ Toggle 'done' status for region.
 ### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="25"> Voxel overlay `(q)`
 Toggle voxel overlay visualization in 2D slice view. Overlay opacity can be adjusted by pressing the `left and right arrow keys`, or via the **Settings** menu.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="25"> Done `(q)`
-Toggle overlay visualization in 2D slice view.
+### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="25"> Outlines `(e)`
+Toggle region outline visualization in 2D slice view.
 
+### <img src="https://user-images.githubusercontent.com/289957/112350124-a7553500-8c9f-11eb-9d8e-44820a2de85c.png" width="25"> Rescale full `(=)`
+Adjust window/level settings to full range of current z-slice intensities.
+
+### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="25"> Rescale partial `(-)`
+Adjust window/level settings to condensed range of current z-slice intensities.
+
+### <img src="https://user-images.githubusercontent.com/289957/112366315-09696680-8caf-11eb-8017-3852ba629a3d.png" width="25"> Auto rescale `([)`
+Automatically adjust window/level settings (full or partial, whichever was most recently selected) to current z-slice intensities when z changes.
 
 ### Both modes:
 
