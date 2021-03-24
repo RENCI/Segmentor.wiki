@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/289957/112331717-8be22e00-8c8f-11eb-84d7-b9454f42b8d5.png)
+![](https://user-images.githubusercontent.com/289957/112334462-d19ff600-8c91-11eb-80bc-f3ab3aa2f584.png)
 
 ## Windows vs. Mac
 Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`.
