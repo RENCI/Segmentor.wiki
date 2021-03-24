@@ -131,7 +131,7 @@ Adjust zoom such that the full volume/slice is visible.
 * Toggle 2D/3D view: `t`
 * Show 2D and 3D view: `r`
 
-## Region Table:
+## Region Table
 
 * Mouse-over cells in the *Id*, *Color*, or *Size* columns to highlight that region in the 3D view
 * Click cells in the *Id* column to select and fly to that region
