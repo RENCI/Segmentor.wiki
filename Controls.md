@@ -32,7 +32,7 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Grow current region: `Left-click outside current region` (2D slice view only)
 * Shrink current region: `Left-click inside current region` (2D slice view only)
 
-### <img src="https://user-images.githubusercontent.com/289957/112349707-55141400-8c9f-11eb-85bb-68b2cce8d893.png" width="25"> Visibility `(v)`
+### <img src="https://user-images.githubusercontent.com/289957/112349707-55141400-8c9f-11eb-85bb-68b2cce8d893.png" width="25" style="border:5px solid black"> Visibility `(v)`
 * Toggle region visibility: `Left-click any region`
 
 ### Both modes:
