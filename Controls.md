@@ -55,7 +55,7 @@ Clean region by removing any unconnected components and filling any holes in 3D.
 ### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="25"> Split `(/)`
 Automatically split region into two parts. 
 
-### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="25"> Done `(d)`
+### <img src="https://user-images.githubusercontent.com/289957/112349900-812f9500-8c9f-11eb-9b8b-cc2c2d6fe1f0.png" width="25"> Done `(d)`
 Toggle 'done' status for region.
 
 ## View settings
