@@ -22,7 +22,7 @@ The Segmentor interface contains three primary views: the **3D view**, **2D slic
 * Rotate around view up vector: `Alt + left-click and drag`
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
-### Edit mode:
+### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="30"> Edit mode:
 
 * Paint (with current label): `Left-click or left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click or left-click and drag`
