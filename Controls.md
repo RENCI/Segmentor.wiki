@@ -58,7 +58,7 @@ Automatically split region into two parts.
 ### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="25"> Done `(d)`
 Toggle 'done' status for region.
 
-
+## View settings
 
 
 
