@@ -1,7 +1,7 @@
-![](https://user-images.githubusercontent.com/289957/112334462-d19ff600-8c91-11eb-80bc-f3ab3aa2f584.png)
-
 ## Windows vs. Mac
-Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`.
+_Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`._
+
+![](https://user-images.githubusercontent.com/289957/112334462-d19ff600-8c91-11eb-80bc-f3ab3aa2f584.png)
 
 ## Modes:
 
