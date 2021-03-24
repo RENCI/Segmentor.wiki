@@ -93,7 +93,7 @@ Turn off visibility for all regions (current region will still be shown).
 ### <img src="https://user-images.githubusercontent.com/289957/112366598-5cdbb480-8caf-11eb-975c-038ac56c1553.png" width="25"> Show plane regions `(p)`
 Turn on visibility for all regions that intersect the current slice plane.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366598-5cdbb480-8caf-11eb-975c-038ac56c1553.png" width="25"> Show neighbors `(k)`
+### <img src="https://user-images.githubusercontent.com/289957/112366603-606f3b80-8caf-11eb-99cc-8debdcbcd855.png" width="25"> Show neighbors `(k)`
 Turn on visibility for all regions close to the current region.
 
 ### X Show x-slice `(x)`
@@ -104,6 +104,9 @@ Show the y-slice (xz plane) at the current position. Press in succession to 'fli
 
 ### Z Show z-slice `(z)`
 Show the z-slice (xy plane) at the current position. Press in succession to 'flip' view.
+
+### <img src="https://user-images.githubusercontent.com/289957/112366625-6a913a00-8caf-11eb-9f10-3c1d10ea6df3.png" width="25"> Reset view (i)
+Adjust zoom such that the full volume/slice is visible.
 
 ### Both modes:
 
