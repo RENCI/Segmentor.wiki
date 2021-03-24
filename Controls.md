@@ -14,7 +14,7 @@ The Segmentor interface contains three primary views: the **3D view**, **2D slic
 
 <img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="30">
 
-### Navigation mode:
+### <img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="30"> Navigation mode:
 
 * Translate: `Middle-click and drag`
 * Zoom: `Right-click and drag`
