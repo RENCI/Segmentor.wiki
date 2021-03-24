@@ -71,31 +71,31 @@ Toggle region outline visualization in 2D slice view.
 ### <img src="https://user-images.githubusercontent.com/289957/112350124-a7553500-8c9f-11eb-9d8e-44820a2de85c.png" width="20"> Rescale full `(=)`
 Adjust window/level settings to full range of current z-slice intensities.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="25"> Rescale partial `(-)`
+### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="20"> Rescale partial `(-)`
 Adjust window/level settings to condensed range of current z-slice intensities, producing a higher contrast image.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366315-09696680-8caf-11eb-8017-3852ba629a3d.png" width="25"> Auto rescale `([)`
+### <img src="https://user-images.githubusercontent.com/289957/112366315-09696680-8caf-11eb-8017-3852ba629a3d.png" width="20"> Auto rescale `([)`
 Toggle automatically adjusting window/level settings (full or partial, whichever was most recently selected) to current z-slice intensities when z changes.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366335-138b6500-8caf-11eb-9f52-4590a0f102f6.png" width="25"> Smooth normals `(n)`
+### <img src="https://user-images.githubusercontent.com/289957/112366335-138b6500-8caf-11eb-9f52-4590a0f102f6.png" width="20"> Smooth normals `(n)`
 Toggle smooth normals in 3D view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366344-171eec00-8caf-11eb-8368-7ccfc8a0efab.png" width="25"> Smooth surface `(s)`
+### <img src="https://user-images.githubusercontent.com/289957/112366344-171eec00-8caf-11eb-8368-7ccfc8a0efab.png" width="20"> Smooth surface `(s)`
 Toggle smooth surfaces in 3D view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366363-1dad6380-8caf-11eb-909f-b5f8b520ab15.png" width="25"> Show plane `(o)`
+### <img src="https://user-images.githubusercontent.com/289957/112366363-1dad6380-8caf-11eb-909f-b5f8b520ab15.png" width="20"> Show plane `(o)`
 Toggle display of current slice plane representation in 3D view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366397-24d47180-8caf-11eb-8bb4-9e5c9626d60d.png" width="25"> Filter regions `(b)`
+### <img src="https://user-images.githubusercontent.com/289957/112366397-24d47180-8caf-11eb-8bb4-9e5c9626d60d.png" width="20"> Filter regions `(b)`
 Toggle filtering regions based on their **visibility**.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366576-577e6a00-8caf-11eb-95ae-b5344ee104eb.png" width="25"> Clear visibility `(c)`
+### <img src="https://user-images.githubusercontent.com/289957/112366576-577e6a00-8caf-11eb-95ae-b5344ee104eb.png" width="20"> Clear visibility `(c)`
 Turn off visibility for all regions (current region will still be shown).
 
-### <img src="https://user-images.githubusercontent.com/289957/112366598-5cdbb480-8caf-11eb-975c-038ac56c1553.png" width="25"> Show plane regions `(p)`
+### <img src="https://user-images.githubusercontent.com/289957/112366598-5cdbb480-8caf-11eb-975c-038ac56c1553.png" width="20"> Show plane regions `(p)`
 Turn on visibility for all regions that intersect the current slice plane.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366603-606f3b80-8caf-11eb-99cc-8debdcbcd855.png" width="25"> Show neighbors `(k)`
+### <img src="https://user-images.githubusercontent.com/289957/112366603-606f3b80-8caf-11eb-99cc-8debdcbcd855.png" width="20"> Show neighbors `(k)`
 Turn on visibility for all regions close to the current region.
 
 ### X Show x-slice `(x)`
@@ -107,7 +107,7 @@ Show the y-slice (xz plane) at the current position. Press in succession to 'fli
 ### Z Show z-slice `(z)`
 Show the z-slice (xy plane) at the current position. Press in succession to 'flip' view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366625-6a913a00-8caf-11eb-9f10-3c1d10ea6df3.png" width="25"> Reset view (i)
+### <img src="https://user-images.githubusercontent.com/289957/112366625-6a913a00-8caf-11eb-9f10-3c1d10ea6df3.png" width="20"> Reset view (i)
 Adjust zoom such that the full volume/slice is visible.
 
 ### Both modes:
