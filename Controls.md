@@ -22,9 +22,9 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="25"> Edit `(space bar)`
-* Paint (with current label): `left-click or left-click and drag`
-* Overwrite (enables painting over other labels): `Alt + left-click or left-click and drag`
-* Erase (voxels with current label) : `right-click or right-click and drag`
+* Paint (with current label): `left-click` or `left-click and drag`
+* Overwrite (enables painting over other labels): `Alt + left-click` or `left-click and drag`
+* Erase (voxels with current label) : `right-click` or `right-click and drag`
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
 * Add region: `left-click` in empty voxel (2D slice view only)
