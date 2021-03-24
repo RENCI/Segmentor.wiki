@@ -60,6 +60,11 @@ Toggle 'done' status for region.
 
 ## View settings
 
+### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="25"> Voxel overlay `(q)`
+Toggle voxel overlay visualization in 2D slice view. Overlay opacity can be adjusted by pressing the `left and right arrow keys`, or via the **Settings** menu.
+
+### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="25"> Done `(q)`
+Toggle overlay visualization in 2D slice view.
 
 
 ### Both modes:
