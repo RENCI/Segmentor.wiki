@@ -131,17 +131,6 @@ Adjust zoom such that the full volume/slice is visible.
 * Toggle 2D/3D view: `t`
 * Show 2D and 3D view: `r`
 
-### Both modes:
-
-#### General 
-
-* Select current label: `Middle-click or Ctrl + left-click` on segmentation region
-* Move clipping plane: `Ctrl + right-click and drag` or `up arrow` and `down arrow`
-* Zoom to point: `f`
-* Undo: `Ctrl + z`
-* Redo: `Ctrl + y`
-* Show x/y/z slice: `x`/`y`/`z`
-
 ## Region Table:
 
 * Mouse-over cells in the *Id*, *Color*, or *Size* columns to highlight that region in the 3D view
