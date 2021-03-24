@@ -45,69 +45,69 @@ Brush size can be adjusted by pressing `Ctrl + left arrow key` or `Ctrl + right 
 
 Actions are editing operations applied to the current region.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349781-678e4d80-8c9f-11eb-8664-b021000b9a95.png" width="20"> Fill `(l)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349781-678e4d80-8c9f-11eb-8664-b021000b9a95.png" width="20"> Fill `(l)`
 Fill any holes in the region, applied to current z-slice only.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349810-6d842e80-8c9f-11eb-8cd8-31ae0aa3f052.png" width="20"> Update `(u)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349810-6d842e80-8c9f-11eb-8cd8-31ae0aa3f052.png" width="20"> Update `(u)`
 Update region by creating new regions for any unconnected components.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349839-72e17900-8c9f-11eb-9b65-dd19bc1ddb9b.png" width="20"> Clean `(0)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349839-72e17900-8c9f-11eb-9b65-dd19bc1ddb9b.png" width="20"> Clean `(0)`
 Clean region by removing any unconnected components and filling any holes in 3D.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="20"> Split `(/)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="20"> Split `(/)`
 Automatically split region into two parts. 
 
-### <img src="https://user-images.githubusercontent.com/289957/112349900-812f9500-8c9f-11eb-9b8b-cc2c2d6fe1f0.png" width="20"> Done `(d)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349900-812f9500-8c9f-11eb-9b8b-cc2c2d6fe1f0.png" width="20"> Done `(d)`
 Toggle 'done' status for region.
 
 ## View settings
 
-### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="20"> Voxel overlay `(q)`
+#### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="20"> Voxel overlay `(q)`
 Toggle voxel overlay visualization in 2D slice view. Overlay opacity can be adjusted by pressing the `left arrow key` and `right arrow key`, or via the **Settings** menu.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="20"> Outlines `(e)`
+#### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="20"> Outlines `(e)`
 Toggle region outline visualization in 2D slice view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350124-a7553500-8c9f-11eb-9d8e-44820a2de85c.png" width="20"> Rescale full `(=)`
+#### <img src="https://user-images.githubusercontent.com/289957/112350124-a7553500-8c9f-11eb-9d8e-44820a2de85c.png" width="20"> Rescale full `(=)`
 Adjust window/level settings to full range of current z-slice intensities.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="20"> Rescale partial `(-)`
+#### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="20"> Rescale partial `(-)`
 Adjust window/level settings to condensed range of current z-slice intensities, producing a higher contrast image.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366315-09696680-8caf-11eb-8017-3852ba629a3d.png" width="20"> Auto rescale `([)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366315-09696680-8caf-11eb-8017-3852ba629a3d.png" width="20"> Auto rescale `([)`
 Toggle automatically adjusting window/level settings (full or partial, whichever was most recently selected) to current z-slice intensities when z changes.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366335-138b6500-8caf-11eb-9f52-4590a0f102f6.png" width="20"> Smooth normals `(n)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366335-138b6500-8caf-11eb-9f52-4590a0f102f6.png" width="20"> Smooth normals `(n)`
 Toggle smooth normals in 3D view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366344-171eec00-8caf-11eb-8368-7ccfc8a0efab.png" width="20"> Smooth surface `(s)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366344-171eec00-8caf-11eb-8368-7ccfc8a0efab.png" width="20"> Smooth surface `(s)`
 Toggle smooth surfaces in 3D view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366363-1dad6380-8caf-11eb-909f-b5f8b520ab15.png" width="20"> Show plane `(o)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366363-1dad6380-8caf-11eb-909f-b5f8b520ab15.png" width="20"> Show plane `(o)`
 Toggle display of current slice plane representation in 3D view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366397-24d47180-8caf-11eb-8bb4-9e5c9626d60d.png" width="20"> Filter regions `(b)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366397-24d47180-8caf-11eb-8bb4-9e5c9626d60d.png" width="20"> Filter regions `(b)`
 Toggle filtering regions based on their **visibility**.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366576-577e6a00-8caf-11eb-95ae-b5344ee104eb.png" width="20"> Clear visibility `(c)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366576-577e6a00-8caf-11eb-95ae-b5344ee104eb.png" width="20"> Clear visibility `(c)`
 Turn off visibility for all regions (current region will still be shown).
 
-### <img src="https://user-images.githubusercontent.com/289957/112366598-5cdbb480-8caf-11eb-975c-038ac56c1553.png" width="20"> Show plane regions `(p)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366598-5cdbb480-8caf-11eb-975c-038ac56c1553.png" width="20"> Show plane regions `(p)`
 Turn on visibility for all regions that intersect the current slice plane.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366603-606f3b80-8caf-11eb-99cc-8debdcbcd855.png" width="20"> Show neighbors `(k)`
+#### <img src="https://user-images.githubusercontent.com/289957/112366603-606f3b80-8caf-11eb-99cc-8debdcbcd855.png" width="20"> Show neighbors `(k)`
 Turn on visibility for all regions close to the current region.
 
-### X Show x-slice `(x)`
+#### X Show x-slice `(x)`
 Show the x-slice (yz plane) at the current position. Press in succession to 'flip' view.
 
-### Y Show y-slice `(y)`
+#### Y Show y-slice `(y)`
 Show the y-slice (xz plane) at the current position. Press in succession to 'flip' view.
 
-### Z Show z-slice `(z)`
+#### Z Show z-slice `(z)`
 Show the z-slice (xy plane) at the current position. Press in succession to 'flip' view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112366625-6a913a00-8caf-11eb-9f10-3c1d10ea6df3.png" width="20"> Reset view (i)
+#### <img src="https://user-images.githubusercontent.com/289957/112366625-6a913a00-8caf-11eb-9f10-3c1d10ea6df3.png" width="20"> Reset view (i)
 Adjust zoom such that the full volume/slice is visible.
 
 ### Both modes:
