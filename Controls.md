@@ -1,4 +1,4 @@
-_Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`._
+**Windows vs. Mac:** _Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`._
 
 ## Overview
 
