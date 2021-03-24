@@ -4,7 +4,7 @@
 
 The Segmentor interface contains three primary views: the **3D view**, **2D slice view**, and **Region table**. Mouse-based interactions with the 3D and 2D slice views depend upon the current **mode**, which can be selected from the **mode toolbar** above the 2D slice view. The **mode labels** in the 3D and 2D slice views indicate the current mode. Additional actions can be applied to the **current region** being edited via the **action toolbar** to the right of the mode toolbar. Various visualization settings can be controlled using the **view toolbar** to the right of the 2D slice view. These interface components are highlighted in the image below.
 
-![interface](https://user-images.githubusercontent.com/289957/112355550-277d9980-8ca4-11eb-93dc-8c261e8958a8.png)
+![interface](https://user-images.githubusercontent.com/289957/112371834-7253dd00-8cb5-11eb-8ff6-f6d021dcdfb8.png)
 
 ## Current region
 
