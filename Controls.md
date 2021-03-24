@@ -28,7 +28,9 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 ### <img src="https://user-images.githubusercontent.com/289957/112349607-40d01700-8c9f-11eb-813a-e9a5299510ef.png" width="25"> Merge `(m)`
 * Merge with current region: `Left-click any region`
 
-
+### <img src="https://user-images.githubusercontent.com/289957/112349643-49c0e880-8c9f-11eb-9774-0c6e8e7a8f84.png" width="25"> Grow/shrink `(g)`
+* Grow current region: `Left-click outside current region` (2D slice view only)
+* Shrink current region: `Left-click inside current region` (2D slice view only)
 
 ### Both modes:
 
