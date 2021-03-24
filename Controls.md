@@ -23,7 +23,7 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Erase (voxels with current label) : `Right-click or right-click and drag`
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
-* Add region: `Left-click in empty voxel' (2D slice view only)
+* Add region: `Left-click in empty voxel` (2D slice view only)
 
 
 
