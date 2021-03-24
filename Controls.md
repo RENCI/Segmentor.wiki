@@ -15,9 +15,9 @@ Independent of the mode, the user can `middle-click` or `Ctrl + left-click` any 
 The two primary modes are **navigation** mode and **edit** mode. In addition to using the mode toolbar, users can switch between these two modes using the `space bar`. Interactions and keyboard shortcuts for all modes are described in more detail below.
 
 ### <img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="25"> Navigation `(space bar)`
-* Translate: `Middle-click and drag`
-* Zoom: `Right-click and drag`
-* Rotate: `Left-click and drag`
+* Translate: `middle-click and drag`
+* Zoom: `right-click and drag`
+* Rotate: `left-click and drag`
 * Rotate around view up vector: `Alt + left-click and drag`
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
