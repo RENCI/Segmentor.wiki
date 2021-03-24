@@ -38,6 +38,8 @@ Brush size can be adjusted by pressing `Ctrl + left arrow key` or `Ctrl + right 
 * Grow current region: `left-click` outside current region (2D slice view only)
 * Shrink current region: `left-click` inside current region (2D slice view only)
 
+Growing and shrinking is based on the voxel intensity of the current cursor position.
+
 #### <img src="https://user-images.githubusercontent.com/289957/112349707-55141400-8c9f-11eb-85bb-68b2cce8d893.png" width="20"> Visibility `(v)`
 * Toggle region visibility: `left-click` any region
 
@@ -49,7 +51,7 @@ Actions are editing operations applied to the current region.
 Fill any holes in the region, applied to current z-slice only.
 
 #### <img src="https://user-images.githubusercontent.com/289957/112349810-6d842e80-8c9f-11eb-8cd8-31ae0aa3f052.png" width="20"> Update `(u)`
-Update region by creating new regions for any unconnected components.
+Update region by creating new regions for any unconnected components (e.g. the result of manual splitting).
 
 #### <img src="https://user-images.githubusercontent.com/289957/112349839-72e17900-8c9f-11eb-9b65-dd19bc1ddb9b.png" width="20"> Clean `(0)`
 Clean region by removing any unconnected components and filling any holes in 3D.
@@ -119,6 +121,13 @@ Show the z-slice (xy plane) at the current position. Press in succession to 'fli
 
 #### <img src="https://user-images.githubusercontent.com/289957/112366625-6a913a00-8caf-11eb-9f10-3c1d10ea6df3.png" width="20"> Reset view (i)
 Adjust zoom such that the full volume/slice is visible.
+
+## Other controls
+
+* Move clipping plane: `Ctrl + right-click and drag` or `up arrow` and `down arrow`
+* Zoom to point: `f`
+* Undo: `Ctrl + z`
+* Redo: `Ctrl + y`
 
 ### Both modes:
 
