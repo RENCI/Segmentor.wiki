@@ -6,7 +6,7 @@ The Segmentor interface contains three primary views: the **3D view**, **2D slic
 
 ![interface](https://user-images.githubusercontent.com/289957/112355550-277d9980-8ca4-11eb-93dc-8c261e8958a8.png)
 
-## Modes:
+## Modes
 
 The two primary modes are **navigation** mode and **edit** mode. In addition to using the mode toolbar, users can switch between these two modes using the `space bar`. Interactions and keyboard shortcuts for all modes are described in more detail below.
 
