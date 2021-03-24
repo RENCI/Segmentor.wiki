@@ -70,7 +70,7 @@ Toggle region outline visualization in 2D slice view.
 Adjust window/level settings to full range of current z-slice intensities.
 
 ### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="25"> Rescale partial `(-)`
-Adjust window/level settings to condensed range of current z-slice intensities.
+Adjust window/level settings to condensed range of current z-slice intensities, producing a higher contrast image.
 
 ### <img src="https://user-images.githubusercontent.com/289957/112366315-09696680-8caf-11eb-8017-3852ba629a3d.png" width="25"> Auto rescale `([)`
 Toggle automatically adjusting window/level settings (full or partial, whichever was most recently selected) to current z-slice intensities when z changes.
