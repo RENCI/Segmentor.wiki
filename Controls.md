@@ -25,6 +25,7 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Paint (with current label): `left-click` or `left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click` or `left-click and drag`
 * Erase (voxels with current label) : `right-click` or `right-click and drag`
+Brush size can be adjusted by pressing `Ctrl + left arrow key` or `Ctrl + right arrow key`, or via the **Settings** menu.
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
 * Add region: `left-click` in empty voxel (2D slice view only)
@@ -61,7 +62,7 @@ Toggle 'done' status for region.
 ## View settings
 
 ### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="25"> Voxel overlay `(q)`
-Toggle voxel overlay visualization in 2D slice view. Overlay opacity can be adjusted by pressing the `left and right arrow keys`, or via the **Settings** menu.
+Toggle voxel overlay visualization in 2D slice view. Overlay opacity can be adjusted by pressing the `left arrow key` and `right arrow key`, or via the **Settings** menu.
 
 ### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="25"> Outlines `(e)`
 Toggle region outline visualization in 2D slice view.
