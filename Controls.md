@@ -21,54 +21,54 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Rotate around view up vector: `Alt + left-click and drag`
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
-#### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="25"> Edit `(space bar)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="20"> Edit `(space bar)`
 * Paint (with current label): `left-click` or `left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click` or `left-click and drag`
 * Erase (voxels with current label) : `right-click` or `right-click and drag`
 
 Brush size can be adjusted by pressing `Ctrl + left arrow key` or `Ctrl + right arrow key`, or via the **Settings** menu.
 
-#### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="20"> Add `(a)`
 * Add region: `left-click` in empty voxel (2D slice view only)
 
-#### <img src="https://user-images.githubusercontent.com/289957/112349607-40d01700-8c9f-11eb-813a-e9a5299510ef.png" width="25"> Merge `(m)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349607-40d01700-8c9f-11eb-813a-e9a5299510ef.png" width="20"> Merge `(m)`
 * Merge with current region: `Left-click` any region
 
-#### <img src="https://user-images.githubusercontent.com/289957/112349643-49c0e880-8c9f-11eb-9774-0c6e8e7a8f84.png" width="25"> Grow/shrink `(g)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349643-49c0e880-8c9f-11eb-9774-0c6e8e7a8f84.png" width="20"> Grow/shrink `(g)`
 * Grow current region: `left-click` outside current region (2D slice view only)
 * Shrink current region: `left-click` inside current region (2D slice view only)
 
-#### <img src="https://user-images.githubusercontent.com/289957/112349707-55141400-8c9f-11eb-85bb-68b2cce8d893.png" width="25"> Visibility `(v)`
+#### <img src="https://user-images.githubusercontent.com/289957/112349707-55141400-8c9f-11eb-85bb-68b2cce8d893.png" width="20"> Visibility `(v)`
 * Toggle region visibility: `left-click` any region
 
 ## Actions
 
 Actions are editing operations applied to the current region.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349781-678e4d80-8c9f-11eb-8664-b021000b9a95.png" width="25"> Fill `(l)`
+### <img src="https://user-images.githubusercontent.com/289957/112349781-678e4d80-8c9f-11eb-8664-b021000b9a95.png" width="20"> Fill `(l)`
 Fill any holes in the region, applied to current z-slice only.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349810-6d842e80-8c9f-11eb-8cd8-31ae0aa3f052.png" width="25"> Update `(u)`
+### <img src="https://user-images.githubusercontent.com/289957/112349810-6d842e80-8c9f-11eb-8cd8-31ae0aa3f052.png" width="20"> Update `(u)`
 Update region by creating new regions for any unconnected components.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349839-72e17900-8c9f-11eb-9b65-dd19bc1ddb9b.png" width="25"> Clean `(0)`
+### <img src="https://user-images.githubusercontent.com/289957/112349839-72e17900-8c9f-11eb-9b65-dd19bc1ddb9b.png" width="20"> Clean `(0)`
 Clean region by removing any unconnected components and filling any holes in 3D.
 
-### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="25"> Split `(/)`
+### <img src="https://user-images.githubusercontent.com/289957/112349874-7b39b400-8c9f-11eb-8463-5e33c39e6152.png" width="20"> Split `(/)`
 Automatically split region into two parts. 
 
-### <img src="https://user-images.githubusercontent.com/289957/112349900-812f9500-8c9f-11eb-9b8b-cc2c2d6fe1f0.png" width="25"> Done `(d)`
+### <img src="https://user-images.githubusercontent.com/289957/112349900-812f9500-8c9f-11eb-9b8b-cc2c2d6fe1f0.png" width="20"> Done `(d)`
 Toggle 'done' status for region.
 
 ## View settings
 
-### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="25"> Voxel overlay `(q)`
+### <img src="https://user-images.githubusercontent.com/289957/112350018-9e646380-8c9f-11eb-8eed-734dfc2aa6db.png" width="20"> Voxel overlay `(q)`
 Toggle voxel overlay visualization in 2D slice view. Overlay opacity can be adjusted by pressing the `left arrow key` and `right arrow key`, or via the **Settings** menu.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="25"> Outlines `(e)`
+### <img src="https://user-images.githubusercontent.com/289957/112350050-a2908100-8c9f-11eb-8cf7-90d9f88e5b6c.png" width="20"> Outlines `(e)`
 Toggle region outline visualization in 2D slice view.
 
-### <img src="https://user-images.githubusercontent.com/289957/112350124-a7553500-8c9f-11eb-9d8e-44820a2de85c.png" width="25"> Rescale full `(=)`
+### <img src="https://user-images.githubusercontent.com/289957/112350124-a7553500-8c9f-11eb-9d8e-44820a2de85c.png" width="20"> Rescale full `(=)`
 Adjust window/level settings to full range of current z-slice intensities.
 
 ### <img src="https://user-images.githubusercontent.com/289957/112350195-aae8bc00-8c9f-11eb-8ae5-8dc1a918f0c5.png" width="25"> Rescale partial `(-)`
