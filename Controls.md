@@ -12,9 +12,9 @@ The Segmentor interface contains three primary views: the **3D view**, **2D slic
 
 ![navigation icon](https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png) Switch between **Navigation** and **Edit** modes by pressing the space bar, or with the `Mode` (N or E) GUI control.
 
-<img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="30">
+<img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="25">
 
-### <img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="30"> Navigation mode:
+### <img src="https://user-images.githubusercontent.com/289957/112348213-fef2a100-8c9d-11eb-98aa-37e868e0a8cf.png" width="25"> Navigation mode:
 
 * Translate: `Middle-click and drag`
 * Zoom: `Right-click and drag`
@@ -22,7 +22,7 @@ The Segmentor interface contains three primary views: the **3D view**, **2D slic
 * Rotate around view up vector: `Alt + left-click and drag`
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
-### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="30"> Edit mode:
+### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="25"> Edit mode:
 
 * Paint (with current label): `Left-click or left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click or left-click and drag`
