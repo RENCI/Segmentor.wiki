@@ -22,22 +22,22 @@ The two primary modes are **navigation** mode and **edit** mode. In addition to 
 * Rotate around view right vector: `Ctrl + left-click and drag`
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349510-2a29c000-8c9f-11eb-964b-2a867b77eb7e.png" width="25"> Edit `(space bar)`
-* Paint (with current label): `Left-click or left-click and drag`
+* Paint (with current label): `left-click or left-click and drag`
 * Overwrite (enables painting over other labels): `Alt + left-click or left-click and drag`
-* Erase (voxels with current label) : `Right-click or right-click and drag`
+* Erase (voxels with current label) : `right-click or right-click and drag`
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349575-3a419f80-8c9f-11eb-909c-0e3acfdcedee.png" width="25"> Add `(a)`
-* Add region: `Left-click in empty voxel` (2D slice view only)
+* Add region: `left-click in empty voxel` (2D slice view only)
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349607-40d01700-8c9f-11eb-813a-e9a5299510ef.png" width="25"> Merge `(m)`
 * Merge with current region: `Left-click any region`
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349643-49c0e880-8c9f-11eb-9774-0c6e8e7a8f84.png" width="25"> Grow/shrink `(g)`
-* Grow current region: `Left-click outside current region` (2D slice view only)
-* Shrink current region: `Left-click inside current region` (2D slice view only)
+* Grow current region: `left-click outside current region` (2D slice view only)
+* Shrink current region: `left-click inside current region` (2D slice view only)
 
 ### <img src="https://user-images.githubusercontent.com/289957/112349707-55141400-8c9f-11eb-85bb-68b2cce8d893.png" width="25"> Visibility `(v)`
-* Toggle region visibility: `Left-click any region`
+* Toggle region visibility: `left-click any region`
 
 ## Actions
 
