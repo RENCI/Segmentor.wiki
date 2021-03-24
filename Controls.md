@@ -1,6 +1,8 @@
-**Windows vs. Mac:** _Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`._
+**Windows vs. Mac:** _Controls below assume a Windows keyboard with `Alt` and `Ctrl` keys. On a Mac, `Option` should be substituted for `Alt`, and `Command` for `Ctrl`._ 
 
 ## Overview
+
+The Segmentor interface contains three primary views: the _3D view_, _2D slice view_, and _Region table_. Mouse-based interactions with the 3D and 2D slice views depend upon the current _mode_, which can be selected from the _mode toolbar_ above the 2D slice view. Additional actions can be applied to the _current region_ being edited via the _action toolbar_ to the right of the mode toolbar. Various visualization settings can be controlled using the _view toolbar_ to the right of the 2D slice view.
 
 ![](https://user-images.githubusercontent.com/289957/112334462-d19ff600-8c91-11eb-80bc-f3ab3aa2f584.png)
 
